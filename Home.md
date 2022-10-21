@@ -1,1 +1,1 @@
-All documentation is [here](../help/TOC.md)
+All documentation is [here](../blob/master/help/TOC.md)
