@@ -1,15 +1,23 @@
 [Return to Main Page](../root/master/README.md)
 
-**Backup**
-[Backup via Wizard](./Backup/Backup%20via%20Wizard/Backup%20Wizard.md)
-[Backup Console Tool](./Backup/Backup%20via%20Console%20Tool.md)
-**Restore**
-[Restoration Wizard](./Restore/Restoration%20Wizard.md)
-**Schedule**
-[Scheduler Tray Application](./Schedule/Scheduler%20Tray%20Application/Scheduler%20Tray%20Application.md)
+# Backup
 
-[Manage Logs](./Manage%20Logs/Manage%20Logs.md)
+[Backup via Wizard](./Backup/Backup-via-Wizard/Backup-Wizard)
 
-[Checksum Console Tool](./Checksum%20Console%20Tool.md)
+[Backup Console Tool](./Backup/Backup-via-Console-Tool)
 
-[BUtil Application Command Line Arguments](./BUtil%20Application/Command%20Line%20Arguments%20of%20Configurator%20Application.md)
+# Restore
+
+[Restoration Wizard](./Restore/Restoration-Wizard)
+
+# Schedule
+
+[Scheduler Tray Application](./Schedule/Scheduler-Tray-Application/Scheduler-Tray-Application)
+
+# Other
+
+[Manage Logs](./Manage-Logs/Manage-Logs)
+
+[Checksum Console Tool](./Checksum-Console-Tool)
+
+[BUtil Application Command Line Arguments](./BUtil-Application/Command-Line-Arguments-of-Configurator-Application)
