@@ -1,6 +1,4 @@
-# Backup Wizard
-
-## How Can I Backup The Data?
+# How Can I Backup The Data?
 
 You can do this either from Configurator \ Tasks or via Start \ Program files(see picture 1).
 
@@ -8,7 +6,7 @@ You can do this either from Configurator \ Tasks or via Start \ Program files(se
 
 All tasks are in the list (1). You can uncheck some tasks (2), select the proper process priority (3) and task after completion of backup (4). To Run backup you can click on button (5). Also you can close (7).</P>
 
-## Color Legend
+# Color Legend
 
 All tasks in wizard change color through processing:
 - **gray color** for unchecked tasks;
@@ -16,7 +14,7 @@ All tasks in wizard change color through processing:
 - **green color** for finished tasks without errors;
 - **red color** for finished tasks with errors.
 
-## Block-diagramm of backup wizard processing
+# Block-diagramm of backup wizard processing
 
 Diagram is shown on picture 2.
 

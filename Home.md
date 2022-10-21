@@ -1,6 +1,4 @@
-# Help
-
-[Return to Main Page](../README.md)
+[Return to Main Page](../root/master/README.md)
 
 **Backup**
 [Backup via Wizard](./Backup/Backup%20via%20Wizard/Backup%20Wizard.md)
@@ -14,4 +12,4 @@
 
 [Checksum Console Tool](./Checksum%20Console%20Tool.md)
 
-[BUtil Application Command Line Arguments](./BUtil%20Application/Command%20Line%20Arguments.md)
+[BUtil Application Command Line Arguments](./BUtil%20Application/Command%20Line%20Arguments%20of%20Configurator%20Application.md)
